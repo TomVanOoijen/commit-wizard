@@ -1,10 +1,9 @@
 # Commit Wizard
 
-Customized Git commit wizard with Desk ticket integration.
+Customized Git commit wizard.
 
 ## Features
 - **Fast Startup**: Minimal dependencies and optimized build.
-- **Desk Ticket Integration**: Quickly add Desk.com ticket links to your commits.
 - **Single-Line Format**: Optimized for concise, readable git logs.
 - **Conventional Commits**: Guides you through creating standard messages.
 - **Configurable**: Fully customizable via `.easycommitrc.json` or `package.json`.
@@ -22,14 +21,6 @@ git cw
 
 ### Options
 - `--dry-run`: Preview the commit message without actually committing.
-
-### Available Options
-- `types`: Custom array of commit types.
-- `maxHeaderLength`: Default 72.
-- `scopes`: Array of strings or `"auto"`.
-- `requireScope`: Boolean.
-- `requireBodyForTypes`: Array of types that require a body.
-- `addEmoji`: Boolean (default false).
 
 ## Performance
 `commit-wizard` is designed for speed:
