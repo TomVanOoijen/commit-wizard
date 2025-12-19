@@ -1,0 +1,41 @@
+{
+  "name": "commit-wizard",
+  "version": "1.0.1",
+  "description": "Customized Git commit wizard",
+  "type": "module",
+  "bin": {
+    "git-cw": "./dist/cli.js",
+    "cw": "./dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "dev": "tsup src/cli.ts --format esm --watch --execute \"node dist/cli.js\"",
+    "build": "tsup",
+    "test": "vitest run",
+    "lint": "eslint src --ext .ts",
+    "release": "npm run build && npm test && npm publish"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@inquirer/prompts": "^7.1.0",
+    "execa": "^9.5.2",
+    "lilconfig": "^3.1.3",
+    "picocolors": "^1.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.10",
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TomVanOoijen/commit-wizard.git"
+  },
+  "author": "Tom van Ooijen",
+  "license": "MIT"
+}
